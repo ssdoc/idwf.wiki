@@ -352,3 +352,8 @@ Get Inventories
 
 - Untuk mencari data `booking` yang dilakukan berikut dengan statusnya berdasarkan `id` yang kita tentukan dapat melalui `API` `/bookings/search`. [Documentation](http://docs.tpa.travelio.com/#api-Bookings-SearchBookings)
 
+
+## Contact Us
+```
+if (error || issue) sendEmail('dev@travelio.com');
+```
