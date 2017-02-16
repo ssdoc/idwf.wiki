@@ -355,5 +355,5 @@ Get Inventories
 
 ## Contact Us
 ```
-if (error || issue) sendEmail('dev@travelio.com');
+if (error || issue) sendEmail('dev@travelio.com',subject,message);
 ```
