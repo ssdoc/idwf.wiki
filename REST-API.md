@@ -36,7 +36,7 @@ Metadata API sebagai berikut :
 }
 ```
 
-Catatan : Jika terjadi `error` dan belum mengetahui permasalahanya bisa mengirimkan email ke `dev@travelio.com` berikut dengan "`errorCode`" dan "`message`". ^^
+Catatan : Jika terjadi `error` dan belum mengetahui permasalahanya bisa mengirimkan email ke `dev@travelio.com` berikut dengan "`errorCode`", "`message`" berikut dengan "`data`" yang dikirim ke `API`. ^^
 
 ## Workflows 
 
@@ -61,7 +61,7 @@ Untuk master data `Country`, `City`, `Area` sudah kita sediakan pada `API` untuk
 - [Area](http://docs.tpa.travelio.com/#api-Areas-SearchAreas)
 
 Untuk `Search Property` dapat menggunakan `/properties/search` 
-Sedangkan untuk mendapatkan harga property bisa menggunakan `/properties/getInventories' [Documentation](http://docs.tpa.travelio.com/#api-Properties-GetInventories)
+Sedangkan untuk mendapatkan harga property bisa menggunakan `/properties/getInventories` [Documentation](http://docs.tpa.travelio.com/#api-Properties-GetInventories)
 
 Dengan hasil sebagai berikut : 
 ```
