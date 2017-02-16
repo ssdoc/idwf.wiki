@@ -40,10 +40,10 @@ Catatan : Jika terjadi `error` dan belum mengetahui permasalahanya bisa mengirim
 
 ## Workflows 
 
-- Search property
-- Available Room
-- Create Booking
-- Invoicing
+- [Search property](#search-property)
+- [Rooms Available](#rooms-available)
+- [Create Booking](#create-booking)
+- [Search Booking](#search-booking)
 
 ### Search Property
 
@@ -348,7 +348,7 @@ Get Inventories
 
 - Untuk membuat booking dengan `API` `/bookings`, lihat [Documentasinya](http://docs.tpa.travelio.com/#api-Bookings-CreateBooking)
 
-### Invoicing
+### Search Booking
 
 - Untuk mencari data `booking` yang dilakukan berikut dengan statusnya berdasarkan `id` yang kita tentukan dapat melalui `API` `/bookings/search`. [Documentation](http://docs.tpa.travelio.com/#api-Bookings-SearchBookings)
 
