@@ -340,7 +340,7 @@ Get Inventories
 }
 ```
 
-### Available Room
+### Rooms Available
 
 - Untuk memastikan `room` yang akan di-cari secara `stock` tersedia, maka kita harus request ke API kembali dengan `getAvailableRooms` atau `/properties/getAvailableRooms`. karena `getInventories` merupakan hasil `catch` data brapa detik terakhir. [Documentation](http://docs.tpa.travelio.com/#api-Properties-GetAvailableRooms)
 
