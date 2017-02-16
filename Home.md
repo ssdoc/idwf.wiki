@@ -45,7 +45,7 @@ Catatan : Jika terjadi `error` dan belum mengetahui permasalahanya bisa mengirim
 - Create Booking
 - Invoicing
 
-## Search Property
+### Search Property
 
 Pencarian dapat dilakukan setelah kita menyediakan informasi data pencarian seperti : 
 - `Country`, negara mana yang akan di-cari
@@ -61,6 +61,7 @@ Untuk master data `Country`, `City`, `Area` sudah kita sediakan pada `API` untuk
 - [Area](http://docs.tpa.travelio.com/#api-Areas-SearchAreas)
 
 Untuk `Search Property` dapat menggunakan `/properties/search` 
+Sedangkan untuk mendapatkan harga property bisa menggunakan `/properties/getInventories' [Documentation](http://docs.tpa.travelio.com/#api-Properties-GetInventories)
 
 Dengan hasil sebagai berikut : 
 ```
@@ -240,3 +241,114 @@ Dengan hasil sebagai berikut :
     ]
 }
 ```
+
+Get Inventories
+
+```
+{
+    "status": "success",
+    "data": [
+        {
+            "propertyId": "property_id",
+            "roomId": "room_id",
+            "roomName": "room_name",
+            "capacity": 2,
+            "images": [
+                {
+                    "_id": "image_id",
+                    "c_oriUrl": "image_url"
+                },
+                {
+                    "_id": "image_id",
+                    "c_oriUrl": "image_url"
+                }
+            ],
+            "roomFacilities": [
+                {
+                    "_id": "room_facility_id",
+                    "name": "room_facility_name"
+                },
+                {
+                    "_id": "room_facility_id",
+                    "name": "room_facility_name"
+                }
+            ],
+            "roomType": "room_type",
+            "size": "room_size",
+            "numberOfBathrooms": 0,
+            "bedConfigurations": [
+                {
+                    "type": "bed_configuration_type",
+                    "qty": 1
+                },
+                {
+                    "type": "bed_configuration_type",
+                    "qty": 1
+                }
+            ],
+            "instantConfirmation": true,
+            "breakfastIncluded": false,
+            "roomsAvailable": 5,
+            "minimumStay": 1,
+            "totalFare": 26250
+        },
+        {
+            "propertyId": "property_id",
+            "roomId": "room_id",
+            "roomName": "room_name",
+            "capacity": 2,
+            "images": [
+                {
+                    "_id": "image_id",
+                    "c_oriUrl": "image_url"
+                },
+                {
+                    "_id": "image_id",
+                    "c_oriUrl": "image_url"
+                }
+            ],
+            "roomFacilities": [
+                {
+                    "_id": "room_facility_id",
+                    "name": "room_facility_name"
+                },
+                {
+                    "_id": "room_facility_id",
+                    "name": "room_facility_name"
+                }
+            ],
+            "roomType": "room_type",
+            "size": "room_size",
+            "numberOfBathrooms": 0,
+            "bedConfigurations": [
+                {
+                    "type": "bed_configuration_type",
+                    "qty": 1
+                },
+                {
+                    "type": "bed_configuration_type",
+                    "qty": 1
+                }
+            ],
+            "instantConfirmation": true,
+            "breakfastIncluded": false,
+            "roomsAvailable": 5,
+            "minimumStay": 1,
+            "totalFare": 26250
+        },
+    ]
+}
+```
+
+### Available Room
+
+- Untuk memastikan `room` yang akan di-cari secara `stock` tersedia, maka kita harus request ke API kembali dengan `getAvailableRooms` atau `/properties/getAvailableRooms`. karena `getInventories` merupakan hasil `catch` data brapa detik terakhir. [Documentation](http://docs.tpa.travelio.com/#api-Properties-GetAvailableRooms)
+
+### Create Booking 
+
+- Untuk membuat booking dengan `API` `/bookings`, lihat [Documentasinya](http://docs.tpa.travelio.com/#api-Bookings-CreateBooking)
+
+### Invoicing
+
+- Untuk mencari data `booking` yang dilakukan berikut dengan statusnya berdasarkan `id` yang kita tentukan dapat melalui `API` `/bookings/search`. [Documentation](http://docs.tpa.travelio.com/#api-Bookings-SearchBookings)
+
