@@ -36,7 +36,7 @@ Metadata API sebagai berikut :
 }
 ```
 
-Catatan : Jika terjadi `error` dan belum mengetahui permasalahanya bisa mengirimkan email ke `dev@travelio.com` berikut dengan "`errorCode`", "`message`" berikut dengan "`data`" yang dikirim ke `API`. ^^
+Catatan : Jika terjadi `error` dan belum mengetahui permasalahanya bisa mengirimkan email ke `dev@travelio.com` dengan informasi "`errorCode`", "`message`" berikut dengan "`data`" yang dikirim ke `API`. ^^
 
 ## Workflows 
 
