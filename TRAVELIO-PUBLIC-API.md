@@ -4,7 +4,7 @@
 
 [Dokumentasi API](http://docs.tpa.travelio.com)
 
-Sandbox API HIP bisa di akses dengan url  [http://tpa.sandbox.travelio.com](http://tpa.sandbox.travelio.com)
+Sandbox API HIP bisa di akses dengan url  [http://tpa.sandbox.travelio.com/v1/](http://tpa.sandbox.travelio.com/v1/)
 
 Metadata API sebagai berikut : 
 
@@ -39,11 +39,27 @@ Metadata API sebagai berikut :
 Catatan : Jika terjadi `error` dan belum mengetahui permasalahanya bisa mengirimkan email ke `dev@travelio.com` dengan informasi "`errorCode`", "`message`" berikut dengan "`data`" yang dikirim ke `API`. ^^
 
 ## Workflows 
-
+- [Login](#login)
 - [Search property](#search-property)
 - [Rooms Available](#rooms-available)
 - [Create Booking](#create-booking)
 - [Search Booking](#search-booking)
+
+### Login
+
+Login diakses dengan menggunakan `API` `POST` : `/login` atau `http://tpa.sandbox.travelio.com/v1/login`
+dengan parameter `email` dan `password`
+
+`Respond` dari `API` berupa `accessToken` 
+
+Untuk mendapatkan client data, termasuk di dalamnya client id dengan `request` ke `API` `GET` : `/apiClients/getClientData` tanpa ada parameter
+
+Simpan `respond` dari `API` agar bisa mengakses `API`. Sisipkan beberapa data dibawah ini setiap kali mengakses `API` : 
+
+- `travelioB2B` : travelioB2B
+- `travelioAccessToken` : travelioAccessToken
+- `travelioClientId` : travelioClientId
+- `Content-Type` : 'application/json'
 
 ### Search Property
 
