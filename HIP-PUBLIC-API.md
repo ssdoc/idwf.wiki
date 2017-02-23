@@ -52,7 +52,7 @@ dengan parameter `email` dan `password`
 
 `Respond` dari `API` berupa `accessToken` 
 
-Untuk mendapatkan client data, termasuk di dalamnya client id dengan `request` ke `API` `GET` : `/apiClients/getClientData` tanpa ada parameter
+Untuk mendapatkan client data, termasuk di dalamnya client id dengan `request` ke `API` `GET` : `/apiClients/{id}`  , `{id}` didapat pada saat login
 
 Simpan `respond` dari `API` agar bisa mengakses `API`. Sisipkan beberapa data dibawah ini setiap kali mengakses `API` : 
 
