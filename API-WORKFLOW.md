@@ -26,7 +26,7 @@ Staging : `http://tpa.sandbox.travelio.com/v1/`
 
 - Request : [Documentation](http://docs.tpa.travelio.com/#api-Properties-SearchProperties) `/properties/search` `GET` 
 
-	### Get Inventories
+	## Get Inventories
 
 	- Request : [Documentation](http://docs.tpa.travelio.com/#api-Properties-GetInventories) `/properties/getInventories` `POST`
 
@@ -35,7 +35,7 @@ Staging : `http://tpa.sandbox.travelio.com/v1/`
 	- Request : [Documentation](http://docs.tpa.travelio.com/#api-Properties-GetAvailableRooms) `/properties/getAvailableRooms` `POST` 
 	## Get Property
 
-	- Request [Documenation](http://docs.tpa.travelio.com/#api-Properties-GetProperty) `/properties/:id` `GET`
+	- Request [Documentation](http://docs.tpa.travelio.com/#api-Properties-GetProperty) `/properties/:id` `GET`
 
 ## Payment
 
@@ -43,24 +43,25 @@ Staging : `http://tpa.sandbox.travelio.com/v1/`
 
 ## Booking
 
-### Create Booking
+- Create Booking, Search Booking, Get Booking, Get Inventories, Get Voucher
 
-- Request : [Documenation](http://docs.tpa.travelio.com/#api-Bookings-CreateBooking) `/bookings` `POST`
+	### Create Booking
 
-## Search Booking
+	* Request : [Documentation](http://docs.tpa.travelio.com/#api-Bookings-CreateBooking) `/bookings` `POST`
 
-- Request : [Documentation](http://docs.tpa.travelio.com/#api-Bookings-SearchBookings) `/bookings/search` `GET`
+	### Search Booking
 
-## Get Booking
+	* Request : [Documentation](http://docs.tpa.travelio.com/#api-Bookings-SearchBookings) `/bookings/search` `GET`
 
-- Request : [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetBooking) `/bookings/:id` `GET`
+	### Get Booking
 
-## Get Invoice
+	* Request : [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetBooking) `/bookings/:id` `GET`
 
-- Request : [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetInvoice) `/bookings/getInvoice/:id` `GET`
+	### Get Invoice
 
-## Get Voucher
+	* Request : [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetInvoice) `/bookings/getInvoice/:id` `GET`
 
-- Request : [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetVoucher) `/bookings/getVoucher/:id` `GET`
+	### Get Voucher
 
-	
+	* Request : [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetVoucher) `/bookings/getVoucher/:id` `GET`
+
