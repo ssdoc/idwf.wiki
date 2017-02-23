@@ -43,13 +43,13 @@ Staging : `http://tpa.sandbox.travelio.com/v1/`
 
 ## Booking
 
-	### Create Booking
+### Create Booking
 
-	- Request : [Documenation](http://docs.tpa.travelio.com/#api-Bookings-CreateBooking) `/bookings` `POST`
+- Request : [Documenation](http://docs.tpa.travelio.com/#api-Bookings-CreateBooking) `/bookings` `POST`
 
-	## Search Booking
+## Search Booking
 
-	- Request : [Documentation](http://docs.tpa.travelio.com/#api-Bookings-SearchBookings) `/bookings/search` `GET`
+- Request : [Documentation](http://docs.tpa.travelio.com/#api-Bookings-SearchBookings) `/bookings/search` `GET`
 
 ## Get Booking
 
