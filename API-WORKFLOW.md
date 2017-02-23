@@ -1,4 +1,4 @@
-# API WORKFLOW
+# WORKFLOW
 
 `Login` --> `Search Properties` --> `Room Availables` --> `Payment` --> `Booking` --> `Confirmation` --> `Finish`
 
@@ -9,7 +9,7 @@
 
 ## API Base Url
 
-Sandbox : `http://tpa.sandbox.travelio.com/v1/`
+Staging : `http://tpa.sandbox.travelio.com/v1/`
 
 ## Master Data
 
@@ -63,3 +63,4 @@ Sandbox : `http://tpa.sandbox.travelio.com/v1/`
 
 	- Request : [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetVoucher) `/bookings/getVoucher/:id` `GET`
 
+	
