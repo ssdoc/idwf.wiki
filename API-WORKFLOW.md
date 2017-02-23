@@ -39,7 +39,7 @@ Staging : `http://tpa.sandbox.travelio.com/v1/`
 
 ## Payment
 
-	N/A
+- `N/A`
 
 ## Booking
 
@@ -51,16 +51,16 @@ Staging : `http://tpa.sandbox.travelio.com/v1/`
 
 	- Request : [Documentation](http://docs.tpa.travelio.com/#api-Bookings-SearchBookings) `/bookings/search` `GET`
 
-	## Get Booking
+## Get Booking
 
-	- Request : [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetBooking) `/bookings/:id` `GET`
+- Request : [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetBooking) `/bookings/:id` `GET`
 
-	## Get Invoice
+## Get Invoice
 
-	- Request : [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetInvoice) `/bookings/getInvoice/:id` `GET`
+- Request : [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetInvoice) `/bookings/getInvoice/:id` `GET`
 
-	## Get Voucher
+## Get Voucher
 
-	- Request : [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetVoucher) `/bookings/getVoucher/:id` `GET`
+- Request : [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetVoucher) `/bookings/getVoucher/:id` `GET`
 
 	
