@@ -4,7 +4,7 @@
 
 All API calls begin with the base: `http://tpa.sandbox.travelio.com/v1/login`
 
-Online Documentation : [Dokumentation](http://docs.tpa.travelio.com)
+API Online Documentation : [Dokumentation](http://docs.tpa.travelio.com)
 
 The current version of HIP API is **v1**
 
@@ -246,12 +246,36 @@ query string: {
 
 ### Create Booking 
 
-- Untuk membuat booking dengan `API` `/bookings`, lihat [Documentasinya](http://docs.tpa.travelio.com/#api-Bookings-CreateBooking)
+Request[Documentation](http://docs.tpa.travelio.com/#api-Bookings-CreateBooking)
+```
+type : post
+Path: /bookings
+query string: {
+  "roomId":"xxx",
+  "checkinDate":"1",
+  "numberOfNights":"2",
+  "numberOfGuests":"1",
+  "contactEmail":"xxxx",
+  "contactName":"xxxx",
+  "contactPhone":"xxxx",
+  "contactCountryId":"xxxx",
+  "guestName":"xxxx",
+  "guestCountryId":"xxxx",
+  "withBreakfast":"xxxx",
+  "specialRequests":"xxxx"
+}
+```
 
 ### Search Booking
 
-- Untuk mencari data `booking` yang dilakukan berikut dengan statusnya berdasarkan `id` yang kita tentukan dapat melalui `API` `/bookings/search`. [Documentation](http://docs.tpa.travelio.com/#api-Bookings-SearchBookings)
-
+Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-SearchBookings)
+```
+type : get
+Path: /bookings/search
+query string: {
+  "status":"pending,needConf,needPayment,approved,rejected"
+}
+```
 
 ## Contact Us
 ```
