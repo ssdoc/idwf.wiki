@@ -76,7 +76,7 @@ Response
 
 **Required headers**
 
-To make an authenticated call to HIP API required `headers`
+To make an authenticated call to HIP API `required headers`
 
 ```
 {
