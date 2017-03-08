@@ -64,7 +64,7 @@ Last updated : `2017/03/08`
 - [Rooms Availables](#rooms-availables)
 - [Create Booking](#create-booking)
 - [Search Booking](#search-booking)
-- [Others](#others)
+- [Get Booking, Voucher & Invoice](#get-booking, Voucher & Invoice)
 
   ### Get Token
 
@@ -290,21 +290,31 @@ Last updated : `2017/03/08`
   }
   ```
 
-  ### Others
+  ### Get Booking, Voucher & Invoice
 
-  Other tools 
+	- Get Booking 
 
-	### Get Booking
+	Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetBooking)
+      ```
+        type : get
+        Path: /bookings/:id
+      ```
 
-	* Request `GET` : [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetBooking) `/bookings/:id` 
+	- Get Invoice
 
-	### Get Invoice
+	Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetInvoice)
+      ```
+        type : get,
+        Path: /bookings/getInvoice/:id
+      ```
 
-	* Request `GET` : [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetInvoice) `/bookings/getInvoice/:id`
+	- Get Voucher
 
-	### Get Voucher
-
-	* Request `GET` : [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetVoucher) `/bookings/getVoucher/:id`
+	Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetVoucher)
+      ```
+        type : get,
+        Path: /bookings/getVoucher/:id
+      ```
 
 ## Contact Us
 ```
