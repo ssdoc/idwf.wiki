@@ -250,10 +250,10 @@ Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-CreateBooking
 type : post
 Path: /bookings
 data: {
-  "roomId":"xxx",
-  "checkinDate":"1",
-  "numberOfNights":"2",
-  "numberOfGuests":"1",
+  "roomId":"xxxx",
+  "checkinDate":"xxxx",
+  "numberOfNights":"xxxx",
+  "numberOfGuests":"xxxx",
   "contactEmail":"xxxx",
   "contactName":"xxxx",
   "contactPhone":"xxxx",
