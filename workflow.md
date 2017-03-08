@@ -298,7 +298,7 @@ Documentation: `HIP API` | Docs version: `1.0.0` | Last updated : `2017/03/08`
 
   - Get Booking 
 
-  Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetBooking)
+    Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetBooking)
       ```
         type : get
         endpoint: /bookings/:id
@@ -306,7 +306,7 @@ Documentation: `HIP API` | Docs version: `1.0.0` | Last updated : `2017/03/08`
 
   - Get Invoice
 
-  Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetInvoice)
+    Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetInvoice)
       ```
         type : get
         endpoint: /bookings/getInvoice/:id
@@ -314,7 +314,7 @@ Documentation: `HIP API` | Docs version: `1.0.0` | Last updated : `2017/03/08`
 
   - Get Voucher
 
-  Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetVoucher)
+    Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetVoucher)
       ```
         type : get
         endpoint: /bookings/getVoucher/:id
