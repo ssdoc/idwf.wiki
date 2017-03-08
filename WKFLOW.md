@@ -271,7 +271,7 @@ Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-SearchBooking
 type : get
 Path: /bookings/search
 query string: {
-  "status":"pending,needConf,needPayment,approved,rejected"
+  "status":"pending,approved,rejected"
 }
 ```
 
