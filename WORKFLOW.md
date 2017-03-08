@@ -77,7 +77,7 @@ Documentation: `HIP API` | Docs version: `1.0.0` | Last updated : `2017/03/08`
   Request
   ```
   type : post
-  Path: /login
+  Endpoint: /login
   data : {
      email: xxx,
      password: xxx
@@ -124,7 +124,7 @@ Documentation: `HIP API` | Docs version: `1.0.0` | Last updated : `2017/03/08`
   Request #1 : /properties/search [Documentation](http://docs.tpa.travelio.com/#api-Properties-SearchProperties)
   ```
   type : get
-  Path: /properties/search
+  Endpoint: /properties/search
   query string: {
     countryId: countries._id,
     cityId: cities._id
@@ -136,7 +136,7 @@ Documentation: `HIP API` | Docs version: `1.0.0` | Last updated : `2017/03/08`
   Get inventories and fare. fare in `IDR` currency
   ```
   type : get
-  Path: /properties/getInventories
+  Endpoint: /properties/getInventories
   query string: {
     "checkinDate":"20180309",
     "numberOfRooms":"1",
@@ -251,7 +251,7 @@ Documentation: `HIP API` | Docs version: `1.0.0` | Last updated : `2017/03/08`
   Request [Documentation](http://docs.tpa.travelio.com/#api-Properties-GetAvailableRooms)
   ```
   type : post
-  Path: /properties/getAvailableRooms
+  Endpoint: /properties/getAvailableRooms
   data: {
     "checkinDate":"20180309",
     "numberOfRooms":"1",
@@ -266,7 +266,7 @@ Documentation: `HIP API` | Docs version: `1.0.0` | Last updated : `2017/03/08`
   Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-CreateBooking)
   ```
   type : post
-  Path: /bookings
+  Endpoint: /bookings
   data: {
     "roomId":"xxxx",
     "checkinDate":"xxxx",
@@ -288,7 +288,7 @@ Documentation: `HIP API` | Docs version: `1.0.0` | Last updated : `2017/03/08`
   Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-SearchBookings)
   ```
   type : get
-  Path: /bookings/search
+  Endpoint: /bookings/search
   query string: {
     "status":"pending,approved,rejected"
   }
@@ -301,7 +301,7 @@ Documentation: `HIP API` | Docs version: `1.0.0` | Last updated : `2017/03/08`
 	Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetBooking)
       ```
         type : get
-        Path: /bookings/:id
+        Endpoint: /bookings/:id
       ```
 
 	- Get Invoice
@@ -309,7 +309,7 @@ Documentation: `HIP API` | Docs version: `1.0.0` | Last updated : `2017/03/08`
 	Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetInvoice)
       ```
         type : get
-        Path: /bookings/getInvoice/:id
+        Endpoint: /bookings/getInvoice/:id
       ```
 
 	- Get Voucher
@@ -317,7 +317,7 @@ Documentation: `HIP API` | Docs version: `1.0.0` | Last updated : `2017/03/08`
 	Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetVoucher)
       ```
         type : get
-        Path: /bookings/getVoucher/:id
+        Endpoint: /bookings/getVoucher/:id
       ```
 
 ## Contact Us
