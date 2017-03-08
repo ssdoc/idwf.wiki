@@ -77,7 +77,7 @@ Documentation: `HIP API` | Docs version: `1.0.0` | Last updated : `2017/03/08`
   Request
   ```
   type : post
-  Endpoint: /login
+  endpoint: /login
   data : {
      email: xxx,
      password: xxx
@@ -124,7 +124,7 @@ Documentation: `HIP API` | Docs version: `1.0.0` | Last updated : `2017/03/08`
   Request #1 : /properties/search [Documentation](http://docs.tpa.travelio.com/#api-Properties-SearchProperties)
   ```
   type : get
-  Endpoint: /properties/search
+  endpoint: /properties/search
   query string: {
     countryId: countries._id,
     cityId: cities._id
@@ -136,7 +136,7 @@ Documentation: `HIP API` | Docs version: `1.0.0` | Last updated : `2017/03/08`
   Get inventories and fare. fare in `IDR` currency
   ```
   type : get
-  Endpoint: /properties/getInventories
+  endpoint: /properties/getInventories
   query string: {
     "checkinDate":"20180309",
     "numberOfRooms":"1",
@@ -251,7 +251,7 @@ Documentation: `HIP API` | Docs version: `1.0.0` | Last updated : `2017/03/08`
   Request [Documentation](http://docs.tpa.travelio.com/#api-Properties-GetAvailableRooms)
   ```
   type : post
-  Endpoint: /properties/getAvailableRooms
+  endpoint: /properties/getAvailableRooms
   data: {
     "checkinDate":"20180309",
     "numberOfRooms":"1",
@@ -266,7 +266,7 @@ Documentation: `HIP API` | Docs version: `1.0.0` | Last updated : `2017/03/08`
   Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-CreateBooking)
   ```
   type : post
-  Endpoint: /bookings
+  endpoint: /bookings
   data: {
     "roomId":"xxxx",
     "checkinDate":"xxxx",
@@ -288,7 +288,7 @@ Documentation: `HIP API` | Docs version: `1.0.0` | Last updated : `2017/03/08`
   Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-SearchBookings)
   ```
   type : get
-  Endpoint: /bookings/search
+  endpoint: /bookings/search
   query string: {
     "status":"pending,approved,rejected"
   }
@@ -296,28 +296,28 @@ Documentation: `HIP API` | Docs version: `1.0.0` | Last updated : `2017/03/08`
 
   ### Get Booking, Voucher & Invoice
 
-	- Get Booking 
+  - Get Booking 
 
-	Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetBooking)
+  Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetBooking)
       ```
         type : get
-        Endpoint: /bookings/:id
+        endpoint: /bookings/:id
       ```
 
-	- Get Invoice
+  - Get Invoice
 
-	Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetInvoice)
-      ```
-        type : get
-        Endpoint: /bookings/getInvoice/:id
-      ```
-
-	- Get Voucher
-
-	Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetVoucher)
+  Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetInvoice)
       ```
         type : get
-        Endpoint: /bookings/getVoucher/:id
+        endpoint: /bookings/getInvoice/:id
+      ```
+
+  - Get Voucher
+
+  Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetVoucher)
+      ```
+        type : get
+        endpoint: /bookings/getVoucher/:id
       ```
 
 ## Contact Us
