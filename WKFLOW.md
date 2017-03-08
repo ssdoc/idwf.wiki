@@ -64,7 +64,7 @@ Last updated : `2017/03/08`
 - [Rooms Availables](#rooms-availables)
 - [Create Booking](#create-booking)
 - [Search Booking](#search-booking)
-- [Get Booking, Voucher & Invoice](#get-booking, Voucher & Invoice)
+- [Get Booking, Voucher & Invoice](#get-booking-voucher--invoice)
 
   ### Get Token
 
