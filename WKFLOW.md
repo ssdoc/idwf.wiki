@@ -304,7 +304,7 @@ Last updated : `2017/03/08`
 
 	Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetInvoice)
       ```
-        type : get,
+        type : get
         Path: /bookings/getInvoice/:id
       ```
 
@@ -312,7 +312,7 @@ Last updated : `2017/03/08`
 
 	Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-GetVoucher)
       ```
-        type : get,
+        type : get
         Path: /bookings/getVoucher/:id
       ```
 
