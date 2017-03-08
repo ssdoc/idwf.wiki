@@ -108,8 +108,7 @@ type : get
 Path: /properties/search
 query string: {
   countryId: countries._id,
-  cityId: cities._id,
-  numberOfGuests: form.numberOfGuests
+  cityId: cities._id
 }
 ```
 
@@ -228,7 +227,7 @@ Response
 ### Rooms Available
 
 Make sure the `room` is available before create booking.
-response from getInventories is `cache` data for few second ago.
+response from getInventories is `cached` for 24 hours and will be updated when you request `getAvailableRooms`.
 
 Request [Documentation](http://docs.tpa.travelio.com/#api-Properties-GetAvailableRooms)
 ```
