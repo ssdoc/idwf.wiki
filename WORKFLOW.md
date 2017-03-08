@@ -133,7 +133,7 @@
 
   Request #2 : /properties/getInventories [Documentation](http://docs.tpa.travelio.com/#api-Properties-GetInventories)
 
-  Get inventory and fare. fare in `IDR` currency
+  Get inventories and fare. fare in `IDR` currency
   ```
   type : get
   Path: /properties/getInventories
