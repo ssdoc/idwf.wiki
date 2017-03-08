@@ -54,11 +54,11 @@ dengan parameter `email` dan `password`
 
 Untuk mendapatkan client data, termasuk di dalamnya client id dengan `request` ke `API` `GET` : `/apiClients/{id}`  , `{id}` didapat pada saat login
 
-Simpan `respond` dari `API` agar bisa mengakses `API`. Sisipkan beberapa data dibawah ini setiap kali mengakses `API` : 
+Simpan `respond` dari `API` agar bisa mengakses `API`. Sisipkan `headers` setiap kali `request` `API` : 
 
-- `travelioB2B` : travelioB2B
-- `travelioAccessToken` : travelioAccessToken
-- `travelioClientId` : travelioClientId
+- `hipB2B` : hipB2B
+- `hipAccessToken` : hipAccessToken
+- `hipClientId` : hipClientId
 - `Content-Type` : 'application/json'
 
 ### Search Property
