@@ -4,7 +4,7 @@
 
 All API calls begin with the base: `http://tpa.sandbox.travelio.com/v1`
 
-API Online Documentation : [Dokumentation](http://docs.tpa.travelio.com)
+API Online Documentation : [Documentation](http://docs.tpa.travelio.com)
 
 The current version of HIP API is **v1**
 
