@@ -238,7 +238,7 @@ data: {
   "numberOfRooms":"1",
   "numberOfGuests":"2",
   "numberOfNights":"1",
-  "propertyIds":[properties[0]._id,properties[1]._id, ... ]
+  "propertyId":[properties[0]._id,properties[1]._id, ... ]
 }
 ```
 
