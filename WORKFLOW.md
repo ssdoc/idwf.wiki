@@ -10,16 +10,20 @@ Last updated : `2017/03/08`
     - Production : Live environment for production.
 
   - API Calls
-  All API calls begin with the base: `http://tpa.sandbox.travelio.com/v1`
+
+    All API calls begin with the base: `http://tpa.sandbox.travelio.com/v1`
 
   - Documentation
-  API Online Documentation : [Documentation](http://docs.tpa.travelio.com)
+
+    API Online Documentation : [Documentation](http://docs.tpa.travelio.com)
 
   - Versioning
-  The current version of HIP API is **v1**
+
+    The current version of HIP API is **v1**
 
   - Metdata API
-  Understanding metadata API : 
+
+    Understanding metadata API : 
 
   #### HTTP/1.1 200 OK
   ```
