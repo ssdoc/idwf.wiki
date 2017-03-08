@@ -93,11 +93,11 @@ Before searching our properties, you must provide some information, such as belo
 
 - `Countries`, country destination
 - `Cities`, city destination
-- `Areas`, listing areas at the city
+- `Areas`, listing areas on the city
 - `Check-in`, Arrival date
 - `Check-out`, Departure date
 
-We are provide master data of `Countries`, `Cities`, `Areas`. You can look our documentation [here](http://docs.tpa.travelio.com)
+We are provide master data of `Countries`, `Cities`, `Areas`. check it [here](http://docs.tpa.travelio.com)
 
 - [Countries](http://docs.tpa.travelio.com/#api-Countries-SearchCountries)
 - [Cities](http://docs.tpa.travelio.com/#api-Cities-SearchCities)
