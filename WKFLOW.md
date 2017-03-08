@@ -110,13 +110,13 @@ Path: /properties/search
 query string: {
   countryId: countries._id,
   cityId: cities._id,
-  numberOfGuests: form. numberOfGuests
+  numberOfGuests: form.numberOfGuests
 }
 ```
 
 Request #2 : /properties/getInventories [Documentation](http://docs.tpa.travelio.com/#api-Properties-GetInventories)
 
-Get inventory and fare. fare in `IDR`
+Get inventory and fare. fare in `IDR` currency
 ```
 type : get
 Path: /properties/getInventories
