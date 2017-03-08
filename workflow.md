@@ -59,7 +59,7 @@ Documentation: `HIP API` | Docs version: `1.0.0` | Last updated : `2017/03/08`
   send an email to 'dev@travelio.com' with "errorCode", "message" and the "data"
   ```
 
-## Workflows 
+## Booking Flow
 
 `Get Token` --> `Search Properties` --> `Room Availables` --> [`Payment`] --> `Booking` --> `Confirmation` --> `Finish`
 
