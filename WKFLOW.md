@@ -45,14 +45,13 @@ send an email to 'dev@travelio.com' with "errorCode", "message" and the "data"
 ```
 
 ## Workflows 
-- [Login](#login)
 - [Get Token](#get-token)
 - [Search property](#search-property)
 - [Rooms Available](#rooms-available)
 - [Create Booking](#create-booking)
 - [Search Booking](#search-booking)
 
-### Login
+### Get Token
 
 All API requests require you to have `authentication` to the account you’re trying to access. 
 
