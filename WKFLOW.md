@@ -76,6 +76,9 @@ Response
 ```
 
 **Required headers**
+
+To make an authenticated call to HIP API required `headers`
+
 ```
 {
   hipAccessToken: accessToken,
@@ -86,203 +89,47 @@ Response
 
 ### Search Property
 
-Pencarian dapat dilakukan setelah kita menyediakan informasi data pencarian seperti : 
-- `Country`, negara mana yang akan di-cari
-- `City`, Kota mana yang akan di-cari
-- `Area`, Area mana yang akan di-cari
-- `Check-in`, Tanggal awal `booking` untuk property yang akan di-cari
-- `Check-out`, Tanggal akhir `booking` untuk property yang akan di-cari
+Before searching our properties, you must provide some information, such as below : 
 
-Untuk master data `Country`, `City`, `Area` sudah kita sediakan pada `API` untuk informasi lengkapnya dapat di akses pada [Dokumentasi API](http://docs.tpa.travelio.com) kita.
+- `Countries`, country destination
+- `Cities`, city destination
+- `Areas`, listing areas at the city
+- `Check-in`, Arrival date
+- `Check-out`, Departure date
 
-- [Country](http://docs.tpa.travelio.com/#api-Countries-SearchCountries)
-- [City](http://docs.tpa.travelio.com/#api-Cities-SearchCities)
-- [Area](http://docs.tpa.travelio.com/#api-Areas-SearchAreas)
+We are provide master data of `Countries`, `Cities`, `Areas`. You can look our documentation [here](http://docs.tpa.travelio.com)
 
-Untuk `Search Property` dapat menggunakan `/properties/search` 
-Sedangkan untuk mendapatkan harga property bisa menggunakan `/properties/getInventories` [Documentation](http://docs.tpa.travelio.com/#api-Properties-GetInventories)
+- [Countries](http://docs.tpa.travelio.com/#api-Countries-SearchCountries)
+- [Cities](http://docs.tpa.travelio.com/#api-Cities-SearchCities)
+- [Areas](http://docs.tpa.travelio.com/#api-Areas-SearchAreas)
 
-Dengan hasil sebagai berikut : 
+Request #1 : /properties/search
 ```
-{
-    "status": "success",
-    "data": [
-        {
-            "_id": "property_id",
-            "additionalInfos": [
-                {
-                  "title": "info_title",
-                  "description": "info_description"
-                },
-                {
-                  "title": "info_title",
-                  "description": "info_description"
-                }
-            ],
-            "address": "property_address",
-            "area": {
-                "_id": "area_id",
-                "name": "area_name"
-            },
-            "checkinTime": "14:00",
-            "checkoutTime": "12:00",
-            "city": {
-                "_id": "city_id",
-                "name": "city_name"
-            },
-            "country": {
-                "_id": "country_id",
-                "name": "country_name",
-                "code": "country_code"
-            },
-            "description_eng": "property_description",
-            "facilities": [
-                {
-                    _id: "facility_id",
-                    image: {
-                        _id: "image_id",
-                        c_oriUrl: "image_url"
-                    },
-                    name: "facility_name"
-                },
-                {
-                    _id: "facility_id",
-                    image: {
-                        _id: "image_id",
-                        c_oriUrl: "image_url"
-                    },
-                    name: "facility_name"
-                }
-            ],
-            "genId": "gen_id",
-            "images": [
-                {
-                    _id: "image_id",
-                    c_oriUrl: "image_url"
-                },
-                {
-                    _id: "image_id",
-                    c_oriUrl: "image_url"
-                }
-            ],
-            "loc": {
-                "coordinates": [
-                    0,
-                    0
-                ],
-                "type": "Point"
-            },
-            "name": "property_name",
-            "phone1": "phone_1",
-            "phone2": "phone_2",
-            "postalCode": "postal_code_of_property",
-            "propertyType": "property_type",
-            "region": {
-                "_id": "region_id",
-                "name": "region_name"
-            },
-            "stars": 1,
-            "website": "website",
-            "deposit": true,
-            "depositAmount": 1000000,
-            "checkinInstruction": "check_in_instructions",
-            "profilePicture": {
-                _id: "image_id",
-                c_oriUrl: "image_url"
-            },
-            "depositInfo_eng": "deposit_info"
-        },
-        {
-            "_id": "property_id",
-            "additionalInfos": [
-                {
-                  "title": "info_title",
-                  "description": "info_description"
-                },
-                {
-                  "title": "info_title",
-                  "description": "info_description"
-                }
-            ],
-            "address": "property_address",
-            "area": {
-                "_id": "area_id",
-                "name": "area_name"
-            },
-            "checkinTime": "14:00",
-            "checkoutTime": "12:00",
-            "city": {
-                "_id": "city_id",
-                "name": "city_name"
-            },
-            "country": {
-                "_id": "country_id",
-                "name": "country_name",
-                "code": "country_code"
-            },
-            "description_eng": "property_description",
-            "facilities": [
-                {
-                    _id: "facility_id",
-                    image: {
-                        _id: "image_id",
-                        c_oriUrl: "image_url"
-                    },
-                    name: "facility_name"
-                },
-                {
-                    _id: "facility_id",
-                    image: {
-                        _id: "image_id",
-                        c_oriUrl: "image_url"
-                    },
-                    name: "facility_name"
-                }
-            ],
-            "genId": "gen_id",
-            "images": [
-                {
-                    _id: "image_id",
-                    c_oriUrl: "image_url"
-                },
-                {
-                    _id: "image_id",
-                    c_oriUrl: "image_url"
-                }
-            ],
-            "loc": {
-                "coordinates": [
-                    0,
-                    0
-                ],
-                "type": "Point"
-            },
-            "name": "property_name",
-            "phone1": "phone_1",
-            "phone2": "phone_2",
-            "postalCode": "postal_code_of_property",
-            "propertyType": "property_type",
-            "region": {
-                "_id": "region_id",
-                "name": "region_name"
-            },
-            "stars": 1,
-            "website": "website",
-            "deposit": true,
-            "depositAmount": 1000000,
-            "checkinInstruction": "check_in_instructions",
-            "profilePicture": {
-                _id: "image_id",
-                c_oriUrl: "image_url"
-            },
-            "depositInfo_eng": "deposit_info"
-        }
-    ]
+type : get
+Path: /properties/search
+query string: {
+  countryId: countries._id,
+  cityId: cities._id,
+  numberOfGuests: form. numberOfGuests
 }
 ```
 
-Get Inventories
+Request #2 : /properties/getInventories [Documentation](http://docs.tpa.travelio.com/#api-Properties-GetInventories)
 
+Get inventory and fare. fare in `IDR`
+```
+type : get
+Path: /properties/getInventories
+query string: {
+  "checkinDate":"20180309",
+  "numberOfRooms":"1",
+  "numberOfGuests":"2",
+  "numberOfNights":"1",
+  "propertyIds":[properties[0]._id,properties[1]._id, ... ]
+}
+```
+
+Response
 ```
 {
     "status": "success",
@@ -329,7 +176,7 @@ Get Inventories
             "breakfastIncluded": false,
             "roomsAvailable": 5,
             "minimumStay": 1,
-            "totalFare": 26250
+            "totalFare": xxxx
         },
         {
             "propertyId": "property_id",
@@ -373,7 +220,7 @@ Get Inventories
             "breakfastIncluded": false,
             "roomsAvailable": 5,
             "minimumStay": 1,
-            "totalFare": 26250
+            "totalFare": xxxxx
         },
     ]
 }
@@ -381,7 +228,21 @@ Get Inventories
 
 ### Rooms Available
 
-- Untuk memastikan `room` yang akan di-cari secara `stock` tersedia, maka kita harus request ke API kembali dengan `getAvailableRooms` atau `/properties/getAvailableRooms`. karena `getInventories` merupakan hasil `catch` data brapa detik terakhir. [Documentation](http://docs.tpa.travelio.com/#api-Properties-GetAvailableRooms)
+Make sure the `room` is available before create booking.
+response from getInventories is `cache` data for few second ago.
+[Documentation](http://docs.tpa.travelio.com/#api-Properties-GetAvailableRooms)
+
+```
+type : post
+Path: /properties/getAvailableRooms
+query string: {
+  "checkinDate":"20180309",
+  "numberOfRooms":"1",
+  "numberOfGuests":"2",
+  "numberOfNights":"1",
+  "propertyIds":[properties[0]._id,properties[1]._id, ... ]
+}
+```
 
 ### Create Booking 
 
