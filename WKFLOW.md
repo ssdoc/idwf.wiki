@@ -235,7 +235,7 @@ Request [Documentation](http://docs.tpa.travelio.com/#api-Properties-GetAvailabl
 ```
 type : post
 Path: /properties/getAvailableRooms
-query string: {
+data: {
   "checkinDate":"20180309",
   "numberOfRooms":"1",
   "numberOfGuests":"2",
@@ -250,7 +250,7 @@ Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-CreateBooking
 ```
 type : post
 Path: /bookings
-query string: {
+data: {
   "roomId":"xxx",
   "checkinDate":"1",
   "numberOfNights":"2",
