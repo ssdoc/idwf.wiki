@@ -2,7 +2,7 @@
 
 ## Overview
 
-All API calls begin with the base: `http://tpa.sandbox.travelio.com/v1/login`
+All API calls begin with the base: `http://tpa.sandbox.travelio.com/v1`
 
 API Online Documentation : [Dokumentation](http://docs.tpa.travelio.com)
 
