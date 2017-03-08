@@ -103,7 +103,7 @@ We are provide master data of `Countries`, `Cities`, `Areas`. You can look our d
 - [Cities](http://docs.tpa.travelio.com/#api-Cities-SearchCities)
 - [Areas](http://docs.tpa.travelio.com/#api-Areas-SearchAreas)
 
-Request #1 : /properties/search
+Request #1 : /properties/search [Documentation](http://docs.tpa.travelio.com/#api-Properties-SearchProperties)
 ```
 type : get
 Path: /properties/search
@@ -230,8 +230,8 @@ Response
 
 Make sure the `room` is available before create booking.
 response from getInventories is `cache` data for few second ago.
-[Documentation](http://docs.tpa.travelio.com/#api-Properties-GetAvailableRooms)
 
+Request [Documentation](http://docs.tpa.travelio.com/#api-Properties-GetAvailableRooms)
 ```
 type : post
 Path: /properties/getAvailableRooms
@@ -246,7 +246,7 @@ query string: {
 
 ### Create Booking 
 
-Request[Documentation](http://docs.tpa.travelio.com/#api-Bookings-CreateBooking)
+Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-CreateBooking)
 ```
 type : post
 Path: /bookings
