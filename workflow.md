@@ -283,6 +283,11 @@ Documentation: `HIP API` | Docs version: `1.0.0` | Last updated : `2017/03/08`
   }
   ```
 
+  Notes : 
+  ```
+  For manual payments we will redirect user to "booking notification url" 
+  ```
+
   ### Search Booking
 
   Request [Documentation](http://docs.tpa.travelio.com/#api-Bookings-SearchBookings)
