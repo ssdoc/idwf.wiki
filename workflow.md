@@ -283,9 +283,9 @@ Documentation: `HIP API` | Docs version: `1.0.0` | Last updated : `2017/03/08`
   }
   ```
 
-  Notes : 
+  Note : 
   ```
-  For manual payments we will redirect user to "booking notification url" 
+  For manual payments api will redirect user to "booking notification url" 
   ```
 
   ### Search Booking
