@@ -1,4 +1,4 @@
-Example : request [requestJs](https://github.com/request/request)
+Example : [requestJs](https://github.com/request/request)
 
 ```
 var options = {
