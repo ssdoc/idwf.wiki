@@ -2,7 +2,7 @@ Example : request [requestJs](https://github.com/request/request)
 
 ```
 var options = {
-	url: 'http://tpa.sandbox.travelio.com/properties/search?name=Green',
+	url: 'http://tpa.sandbox.travelio.com/v1/properties/search?name=Green',
 	method: 'GET',
 	headers: {
 		'hipClientId': 'xxxxxxxxx',
