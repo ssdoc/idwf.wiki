@@ -77,7 +77,7 @@ Documentation: `HIP API` | Docs version: `1.0.0` | Last updated : `2017/03/08`
   Request
   ```
   type : post
-  endpoint: /login
+  url: http://tpa.sandbox.travelio.com/login
   data : {
      email: xxx,
      password: xxx
